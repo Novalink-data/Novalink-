@@ -1,124 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#08264d">
-  <meta name="description" content="NOVALINK DATA — affordable connectivity in Ghana. MTN, Telecel and AT data bundles.">
-  <title>NOVALINK DATA | Connect More. Live More.</title>
-  <style>
-    :root{--navy:#08264d;--blue:#103d70;--gold:#e0b653;--pale:#f4f7fb;--ink:#17263a;--muted:#66758a;--line:#e3e9f1}
-    *{box-sizing:border-box}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#fff}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
-    header{background:var(--navy);color:#fff;border-bottom:1px solid #25476c}
-    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-    .brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:.5px}
-    .mark{width:42px;height:42px;border:2px solid var(--gold);border-radius:12px;display:grid;place-items:center;color:var(--gold);font-size:25px;font-weight:900}
-    .brand small{display:block;color:#d6e1ef;font-size:10px;letter-spacing:2px;margin-top:3px}
-    .navlinks{display:flex;gap:25px;font-size:14px;color:#e7edf6}.navlinks a:hover{color:var(--gold)}
-    .pill{border:1px solid var(--gold);color:var(--gold);padding:9px 15px;border-radius:30px;font-size:13px;font-weight:700}
-    .hero{background:linear-gradient(120deg,#08264d 0%,#103d70 70%,#15528a 100%);color:#fff;padding:76px 0 82px;position:relative;overflow:hidden}
-    .hero:after{content:"N";position:absolute;right:4%;top:-95px;font-size:420px;line-height:1;color:#ffffff08;font-weight:900}
-    .hero-inner{position:relative;z-index:1;max-width:730px}
-    .eyebrow{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:2.2px;text-transform:uppercase}
-    h1{font-size:clamp(38px,6vw,66px);line-height:1.04;margin:18px 0 18px;letter-spacing:-1.8px}
-    h1 span{color:var(--gold)}.hero p{font-size:18px;line-height:1.65;color:#dce7f4;max-width:620px}
-    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:9px;font-weight:800;font-size:14px;border:1px solid transparent}
-    .btn.gold{background:var(--gold);color:#10294a}.btn.outline{border-color:#91a9c5;color:#fff}
-    .notice{background:#fff8e8;border:1px solid #f0d99e;color:#74551a;border-radius:10px;padding:13px 15px;font-size:13px;line-height:1.55;margin-top:28px;max-width:690px}
-    section{padding:65px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 34px}
-    .section-head h2{font-size:clamp(26px,4vw,36px);margin:10px 0;color:var(--navy)}
-    .section-head p{color:var(--muted);line-height:1.6}
-    .networks{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-    .network{border:1px solid var(--line);border-radius:15px;padding:24px;background:#fff;box-shadow:0 8px 25px #10294a08}
-    .network .symbol{width:48px;height:48px;border-radius:13px;display:grid;place-items:center;font-weight:900;font-size:16px;margin-bottom:18px}
-    .mtn{background:#fff2c6;color:#9b7100}.at{background:#e8efff;color:#2452a4}.telecel{background:#ffe9e9;color:#b52e3b}
-    .network h3{margin:0 0 7px;color:var(--navy)}.network p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}
-    .how{background:var(--pale)}
-    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-    .step{background:#fff;border:1px solid var(--line);padding:23px;border-radius:14px}
-    .num{color:#a77b24;font-size:12px;font-weight:900;letter-spacing:1px}.step h3{color:var(--navy);margin:10px 0}.step p{color:var(--muted);font-size:14px;line-height:1.6;margin:0}
-    .trust{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-    .trust article{padding:18px;border-left:3px solid var(--gold);background:#fbfcfe}
-    .trust h3{font-size:15px;color:var(--navy);margin:0 0 7px}.trust p{font-size:13px;color:var(--muted);line-height:1.55;margin:0}
-    .cta{background:var(--navy);color:#fff;border-radius:18px;padding:34px;display:flex;align-items:center;justify-content:space-between;gap:25px}
-    .cta h2{margin:0 0 8px;font-size:26px}.cta p{margin:0;color:#d5e1ef;line-height:1.5}
-    footer{background:#061b36;color:#d8e2ef;padding:30px 0;font-size:13px}
-    .foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.foot strong{color:var(--gold)}
-    @media(max-width:720px){.navlinks{display:none}.hero{padding:58px 0}.networks,.steps,.trust{grid-template-columns:1fr}.cta{align-items:flex-start;flex-direction:column}section{padding:52px 0}}
-  </style>
-</head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#08264d">
+<meta name="description" content="NOVALINK DATA — affordable mobile data bundles in Ghana.">
+<title>NOVALINK DATA | Connect More. Live More.</title>
+<style>
+:root{--navy:#08264d;--blue:#103d70;--gold:#e0b653;--pale:#f4f7fb;--ink:#17263a;--muted:#66758a;--line:#e3e9f1}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#fff}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{background:var(--navy);color:#fff;border-bottom:1px solid #25476c}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:.5px}.mark{width:42px;height:42px;border:2px solid var(--gold);border-radius:12px;display:grid;place-items:center;color:var(--gold);font-size:25px}.brand small{display:block;color:#d6e1ef;font-size:10px;letter-spacing:2px;margin-top:3px}.navlinks{display:flex;gap:25px;font-size:14px;color:#e7edf6}.pill{border:1px solid var(--gold);color:var(--gold);padding:9px 15px;border-radius:30px;font-size:13px;font-weight:700}
+.hero{background:linear-gradient(120deg,#08264d,#103d70 70%,#15528a);color:#fff;padding:70px 0}.hero-inner{max-width:730px}.eyebrow{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}h1{font-size:clamp(38px,6vw,64px);line-height:1.04;margin:18px 0}h1 span{color:var(--gold)}.hero p{font-size:18px;line-height:1.6;color:#dce7f4}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:9px;font-weight:800;font-size:14px;border:1px solid transparent;cursor:pointer}.gold{background:var(--gold);color:#10294a}.outline{border-color:#91a9c5;color:#fff;background:transparent}
+section{padding:60px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 30px}.section-head h2{font-size:clamp(26px,4vw,36px);margin:10px 0;color:var(--navy)}.section-head p{color:var(--muted);line-height:1.6}
+.network-tabs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:22px}.tab{border:1px solid var(--line);background:#fff;color:var(--navy);padding:11px 20px;border-radius:30px;font-weight:800;cursor:pointer}.tab.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+.bundle-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.bundle{border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 7px 22px #10294a08}.bundle h3{margin:0 0 6px;color:var(--navy);font-size:20px}.bundle .price{font-size:25px;font-weight:900;color:#9b7100;margin:14px 0}.bundle small{color:var(--muted)}.bundle button{width:100%;background:var(--navy);color:#fff;border:0;border-radius:8px;padding:12px;font-weight:800;cursor:pointer}.bundle button:disabled{opacity:.5;cursor:not-allowed}
+.status{padding:14px 16px;border-radius:10px;background:#f4f7fb;color:#40536b;text-align:center;line-height:1.5}.status.error{background:#fff0f0;color:#a32626}.status.success{background:#edfbf2;color:#176438}.checkout{max-width:620px;margin:30px auto 0;padding:24px;border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:0 10px 30px #10294a0b}.checkout h3{margin:0 0 8px;color:var(--navy)}.selected{padding:12px;background:var(--pale);border-radius:9px;margin:14px 0;font-weight:700}.field{margin:13px 0}.field label{display:block;font-size:13px;font-weight:800;margin-bottom:6px}.field input{width:100%;padding:13px;border:1px solid #ccd6e3;border-radius:8px;font:inherit}.checkout .btn{width:100%;border:0}.checkout .hint{font-size:12px;color:var(--muted);line-height:1.5;margin-top:12px}
+.how{background:var(--pale)}.steps,.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step,.trust article{background:#fff;border:1px solid var(--line);padding:22px;border-radius:14px}.step h3,.trust h3{color:var(--navy);margin:9px 0}.step p,.trust p{color:var(--muted);font-size:14px;line-height:1.6;margin:0}.cta{background:var(--navy);color:#fff;border-radius:18px;padding:32px;display:flex;align-items:center;justify-content:space-between;gap:20px}.cta h2{margin:0 0 8px}.cta p{color:#d5e1ef;line-height:1.5}footer{background:#061b36;color:#d8e2ef;padding:28px 0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.foot strong{color:var(--gold)}
+@media(max-width:720px){.navlinks{display:none}.bundle-grid,.steps,.trust{grid-template-columns:1fr}.hero{padding:52px 0}section{padding:48px 0}.checkout{padding:18px}.cta{align-items:flex-start;flex-direction:column}}
+</style></head>
 <body>
-<header>
-  <div class="wrap nav">
-    <a class="brand" href="#" aria-label="NOVALINK DATA home">
-      <span class="mark">N</span><span>NOVALINK DATA<small>CONNECT MORE. LIVE MORE.</small></span>
-    </a>
-    <nav class="navlinks"><a href="#networks">Networks</a><a href="#how">How it works</a><a href="#about">Why Novalink</a></nav>
-    <span class="pill">GHANA · COMING SOON</span>
-  </div>
-</header>
-
+<header><div class="wrap nav"><a class="brand" href="#"><span class="mark">N</span><span>NOVALINK DATA<small>CONNECT MORE. LIVE MORE.</small></span></a><nav class="navlinks"><a href="#bundles">Bundles</a><a href="#how">How it works</a><a href="#about">Why Novalink</a></nav><span class="pill">GHANA · DATA STORE</span></div></header>
 <main>
-  <section class="hero">
-    <div class="wrap hero-inner">
-      <div class="eyebrow">Your connection. Your way.</div>
-      <h1>Stay connected.<br><span>Go further.</span></h1>
-      <p>Affordable data bundles and a simpler way to stay online. NOVALINK DATA is preparing to bring convenient connectivity options to customers across Ghana.</p>
-      <div class="actions">
-        <a class="btn gold" href="#networks">Explore networks</a>
-        <a class="btn outline" href="#how">How it works</a>
-      </div>
-      <div class="notice"><strong>Pre-launch notice:</strong> Online ordering and payment are not active yet. Bundle availability, prices and delivery will appear here after our supplier and secure payment systems have been tested.</div>
-    </div>
-  </section>
-
-  <section id="networks">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="eyebrow">Networks</div>
-        <h2>Your network, one simple destination.</h2>
-        <p>We are preparing data bundle options for Ghana's major mobile networks. Live packages and accurate prices will be connected from our approved supplier before sales begin.</p>
-      </div>
-      <div class="networks">
-        <article class="network"><div class="symbol mtn">MTN</div><h3>MTN Ghana</h3><p>MTN data bundle options will be listed here once supplier access is confirmed.</p></article>
-        <article class="network"><div class="symbol at">AT</div><h3>AirtelTigo (AT)</h3><p>AT data bundle options will be listed here once supplier access is confirmed.</p></article>
-        <article class="network"><div class="symbol telecel">T</div><h3>Telecel Ghana</h3><p>Telecel data bundle options will be listed here once supplier access is confirmed.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section class="how" id="how">
-    <div class="wrap">
-      <div class="section-head"><div class="eyebrow">Simple process</div><h2>Buying data should be easy.</h2><p>This is the planned customer journey for the live store.</p></div>
-      <div class="steps">
-        <article class="step"><div class="num">STEP 01</div><h3>Choose a network</h3><p>Select MTN, AT or Telecel and browse the available bundle sizes and prices.</p></article>
-        <article class="step"><div class="num">STEP 02</div><h3>Enter the number</h3><p>Enter and carefully confirm the recipient's mobile number before checkout.</p></article>
-        <article class="step"><div class="num">STEP 03</div><h3>Pay and track</h3><p>Pay through a secure checkout and receive an order reference and delivery status.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section id="about">
-    <div class="wrap">
-      <div class="section-head"><div class="eyebrow">The NOVALINK promise</div><h2>Built around trust.</h2><p>We want every customer to know what they are buying, what they are paying and where their order stands.</p></div>
-      <div class="trust">
-        <article><h3>Clear pricing</h3><p>Prices will be shown before payment, based on verified supplier rates and disclosed charges.</p></article>
-        <article><h3>Order transparency</h3><p>Our live store will provide order references and clear status updates when integrated.</p></article>
-        <article><h3>Customer support</h3><p>Support channels and refund procedures will be published before transactions go live.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section style="padding-top:0">
-    <div class="wrap">
-      <div class="cta"><div><h2>Connect more. Live more.</h2><p>NOVALINK DATA is getting ready to serve you.<br>Follow our launch as we prepare our online store.</p></div><span class="pill">LAUNCHING SOON</span></div>
-    </div>
-  </section>
-</main>
-
-<footer><div class="wrap foot"><div><strong>NOVALINK DATA</strong><br>Connect More. Live More.</div><div>Ghana · Digital connectivity<br>© <span id="year"></span> NOVALINK DATA. All rights reserved.</div></div></footer>
-<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-</body>
-</html>
+<section class="hero"><div class="wrap hero-inner"><div class="eyebrow">Your connection. Your way.</div><h1>Stay connected.<br><span>Go further.</span></h1><p>Choose your network, select a data bundle and get connected. Live bundle availability and prices are loaded from our supplier.</p><div class="actions"><a class="btn gold" href="#bundles">Shop data bundles</a><a class="btn outline" href="#how">How it works</a></div></div></section>
+<section id="bundles"><div class="wrap"><div class="section-head"><div class="eyebrow">Available bundles</div><h2>Choose your network.</h2><p>Prices and packages are retrieved live. Select a bundle to continue to secure payment.</p></div>
+<div id="bundle-status" class="status">Loading available bundles…</div>
+<div class="network-tabs" id="network-tabs" hidden><button class="tab active" data-network="mtn">MTN</button><button class="tab" data-network="at">AirtelTigo</button><button class="tab" data-network="telecel">Telecel</button></div>
+<div id="bundle-grid" class="bundle-grid"></div>
+<div class="checkout" id="checkout" hidden><h3>Complete your order</h3><div class="selected" id="selected-bundle"></div>
+<form id="checkout-form"><div class="field"><label for="phone">Recipient phone number</label><input id="phone" name="phone" type="tel" inputmode="numeric" maxlength="10" placeholder="024XXXXXXX" required></div><div class="field"><label for="email">Email address for payment receipt</label><input id="email" name="email" type="email" placeholder="you@example.com" required></div><button class="btn gold" id="pay-button" type="submit">Continue to secure payment</button></form><p class="hint">You will be redirected to Paystack to complete payment. Your data order is submitted only after payment verification.</p></div>
+</div></section>
+<section class="how" id="how"><div class="wrap"><div class="section-head"><div class="eyebrow">Simple process</div><h2>Buying data should be easy.</h2></div><div class="steps"><article class="step"><b>STEP 01</b><h3>Choose a bundle</h3><p>Select MTN, AirtelTigo or Telecel and the data size you need.</p></article><article class="step"><b>STEP 02</b><h3>Enter the number</h3><p>Provide the recipient's Ghana mobile number and your email address.</p></article><article class="step"><b>STEP 03</b><h3>Pay securely</h3><p>Complete payment through Paystack. Your order is submitted after payment is verified.</p></article></div></div></section>
+<section id="about"><div class="wrap"><div class="section-head"><div class="eyebrow">The NOVALINK promise</div><h2>Built around trust.</h2></div><div class="trust"><article><h3>Clear pricing</h3><p>Bundle prices are shown before you pay.</p></article><article><h3>Verified payment</h3><p>Orders are processed only after server-side payment verification.</p></article><article><h3>Order transparency</h3><p>Keep your payment reference if you need help with an order.</p></article></div></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="cta"><div><h2>Connect more. Live more.</h2><p>NOVALINK DATA — simple connectivity across Ghana.</p></div><span class="pill">SHOP DATA</span></div></div></section>
+</main><footer><div class="wrap foot"><div><strong>NOVALINK DATA</strong><br>Connect More. Live More.</div><div>Ghana · Digital connectivity<br>© <span id="year"></span> NOVALINK DATA. All rights reserved.</div></div></footer>
+<script>
+const $=s=>document.querySelector(s);
+let networks=[],activeNetwork="mtn",selectedBundle=null;
+const status=(message,type="")=>{const el=$("#bundle-status");el.textContent=message;el.className="status "+type;};
+function networkKey(n){const v=(String(n.code||n.name||"").toLowerCase()).replace(/[^a-z]/g,"");if(v.includes("mtn"))return"mtn";if(v==="at"||v.includes("airteltigo")||v.includes("tigo"))return"at";if(v.includes("telecel")||v==="vodafone")return"telecel";return v;}
+function money(v){return "GH₵ "+Number(v).toFixed(2);}
+function volume(b){if(b.name)return b.name;if(b.volume_mb){const mb=Number(b.volume_mb);return mb>=1024?(mb/1024).toFixed(mb%1024===0?0:1)+" GB":mb+" MB";}return "Data bundle";}
+function renderBundles(){const net=networks.find(n=>networkKey(n)===activeNetwork);const grid=$("#bundle-grid");grid.innerHTML="";if(!net||!net.available||!net.bundles?.length){grid.innerHTML='<div class="status">No bundles are currently available for this network.</div>';return;}
+net.bundles.forEach(b=>{const card=document.createElement("article");card.className="bundle";const name=document.createElement("h3");name.textContent=volume(b);const desc=document.createElement("small");desc.textContent=net.name||activeNetwork.toUpperCase();const price=document.createElement("div");price.className="price";price.textContent=money(b.selling_price);const btn=document.createElement("button");btn.textContent="Select bundle";btn.addEventListener("click",()=>chooseBundle(b,net));card.append(name,desc,price,btn);grid.append(card);});}
+function chooseBundle(bundle,net){selectedBundle={...bundle,network:net.name||activeNetwork};$("#selected-bundle").textContent=selectedBundle.network+" · "+volume(bundle)+" · "+money(bundle.selling_price);$("#checkout").hidden=false;$("#checkout").scrollIntoView({behavior:"smooth",block:"center"});}
+async function loadBundles(){try{const r=await fetch("/api/bundles",{cache:"no-store"});const d=await r.json();if(!r.ok||!d.ok)throw new Error(d.error||"Could not load bundles.");networks=d.networks||[];if(!networks.length)throw new Error("The supplier returned no available networks.");$("#network-tabs").hidden=false;status("Live bundles loaded. Choose a network below.","success");document.querySelectorAll(".tab").forEach(t=>t.addEventListener("click",()=>{activeNetwork=t.dataset.network;document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active",x===t));renderBundles();}));renderBundles();}catch(e){status(e.message+" Please try again later or contact support.","error");}}
+$("#checkout-form").addEventListener("submit",async e=>{e.preventDefault();if(!selectedBundle)return;const phone=$("#phone").value.trim(),email=$("#email").value.trim();if(!/^0\d{9}$/.test(phone)){alert("Enter a valid 10-digit Ghana phone number.");return;}const button=$("#pay-button");button.disabled=true;button.textContent="Preparing secure payment…";try{const response=await fetch("/api/initialize",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({product_id:selectedBundle.product_id,email})});const data=await response.json();if(!response.ok||!data.ok)throw new Error(data.error||"Unable to initialize payment.");sessionStorage.setItem("novalink_pending_order",JSON.stringify({phone,email,product_id:selectedBundle.product_id,reference:data.reference}));location.href=data.authorization_url;}catch(err){alert(err.message);button.disabled=false;button.textContent="Continue to secure payment";}});
+async function completeReturnedPayment(){const params=new URLSearchParams(location.search);const reference=params.get("reference")||params.get("trxref");if(!reference)return;const raw=sessionStorage.getItem("novalink_pending_order");if(!raw)return;history.replaceState({},document.title,location.pathname);let pending;try{pending=JSON.parse(raw);}catch{return;}if(pending.reference!==reference)return;status("Payment returned. Verifying your payment and submitting your data order…");try{const r=await fetch("/api/order",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({phone:pending.phone,email:pending.email,product_id:pending.product_id,paystack_reference:reference})});const d=await r.json();if(!r.ok||!d.ok)throw new Error(d.error||"Order could not be completed.");sessionStorage.removeItem("novalink_pending_order");status("Payment verified and your data order has been submitted. Keep your payment reference: "+reference,"success");}catch(e){status(e.message+" Your payment reference is "+reference+". Please contact support before attempting payment again.","error");}}
+$("#year").textContent=new Date().getFullYear();loadBundles();completeReturnedPayment();
+</script></body></html>
