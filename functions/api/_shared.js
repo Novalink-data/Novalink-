@@ -1,4 +1,4 @@
-https://dataminesgh.com/api/reseller/v1
+const DATA_MINES_BASE = "https://dataminesgh.com/api/reseller/v1";
 
 export function json(data, status = 200) {
   return new Response(JSON.stringify(data), {
