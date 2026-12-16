@@ -4,7 +4,7 @@ const PAYSTACK_INITIALIZE = "https://api.paystack.co/transaction/initialize";
 
 export async function onRequestPost({ request, env }) {
   try {
-    if (!env.DATA_MINES_API_KEY) return json({ok:false,error:"Supplier setup incomplete. Please contact support."},503);
+    if (!env.RESELLERXPRESS_API_KEY) return json({ok:false,error:"Supplier setup incomplete. Please contact support."},503);
     if (!env.PAYSTACK_SECRET_KEY) return json({ok:false,error:"Payment setup incomplete. Please contact support."},503);
     const input = await request.json().catch(() => null);
     if (!input || typeof input !== "object") return json({ok:false,error:"Invalid request."},400);
