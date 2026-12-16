@@ -1,4 +1,6 @@
-const DATA_MINES_BASE = "https://dataminesgh.com/api/reseller/v1";
+
+
+const RESELLERXPRESS_BASE = "https://resellerxpress.shop/api/v1";
 
 export function json(data, status = 200) {
   return new Response(JSON.stringify(data), {
@@ -12,25 +14,35 @@ export function json(data, status = 200) {
 }
 
 export function getApiKey(env) {
-  return env.DATA_MINES_API_KEY || "";
+  return env.RESELLERXPRESS_API_KEY || "";
 }
 
 export async function supplierFetch(path, env, options = {}) {
   const key = getApiKey(env);
-  if (!key) throw new Error("Server setup incomplete: DATA_MINES_API_KEY secret is missing.");
-  const response = await fetch(`${DATA_MINES_BASE}/${path}`, {
+
+  if (!key) {
+    throw new Error("Server setup incomplete: RESELLERXPRESS_API_KEY secret is missing.");
+  }
+
+  const response = await fetch(`${RESELLERXPRESS_BASE}/${path}`, {
     ...options,
     headers: {
-      "Authorization": `Bearer ${key}`,
-      ...(options.body ? {"Content-Type":"application/json"} : {}),
+      "X-API-KEY": key,
+      ...(options.body ? {"Content-Type": "application/json"} : {}),
       ...(options.headers || {})
     }
   });
+
   const body = await response.json().catch(() => ({}));
+
   if (!response.ok || body.ok === false) {
-    const message = body?.error?.message || `Data supplier returned HTTP ${response.status}.`;
-    throw new Error(message);
+    throw new Error(
+      body?.error?.message ||
+      body?.message ||
+      `ResellerXpress returned HTTP ${response.status}.`
+    );
   }
+
   return body;
 }
 
