@@ -4,7 +4,7 @@ const PAYSTACK_VERIFY = "https://api.paystack.co/transaction/verify/";
 
 export async function onRequestPost({ request, env }) {
   try {
-    if (!env.DATA_MINES_API_KEY) return json({ok:false,error:"Server setup incomplete: DATA_MINES_API_KEY is missing."},503);
+    if (!env.RESELLERXPRESS_API_KEY) return json({ok:false,error:"Server setup incomplete: DATA_MINES_API_KEY is missing."},503);
     if (!env.PAYSTACK_SECRET_KEY) return json({ok:false,error:"Payment setup incomplete: PAYSTACK_SECRET_KEY is missing."},503);
 
     const input = await request.json().catch(() => null);
@@ -45,13 +45,23 @@ export async function onRequestPost({ request, env }) {
       return json({ok:false,error:"Payment amount, currency or customer email does not match this order. Contact support before retrying."},409);
     }
 
-    // Stable supplier client_ref makes a retry idempotent.
-    const clientRef = `NVL-${payRef}`.slice(0,64);
-    const order = await supplierFetch("orders.php", env, {
-      method: "POST",
-      body: JSON.stringify({ product_id: productId, phone, client_ref: clientRef })
-    });
-    return json({ok:true,order:order.order || order.data || order});
+  const clientRef = `NVL-${payRef}`.slice(0, 64);
+
+const order = await supplierFetch("place-order", env, {
+  method: "POST",
+  body: JSON.stringify({
+    plan_id: productId,
+    phone,
+    request_id: clientRef,
+    quantity: 1
+  })
+});
+
+return json({
+  ok: true,
+  message: "Order submitted to supplier.",
+  order
+});
   } catch (e) {
     return json({ok:false,error:e.message || "Order could not be processed."},502);
   }
