@@ -13,16 +13,24 @@ export async function onRequestPost({ request, env }) {
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return json({ok:false,error:"Enter a valid email address."},400);
     if (!Number.isInteger(productId) || productId <= 0) return json({ok:false,error:"Choose a valid bundle."},400);
 
-    const products = await supplierFetch("products.php", env);
-    let chosen = null;
-    for (const net of (products.networks || [])) {
-      const match = (net.bundles || []).find(b => Number(b.product_id) === productId);
-      if (match && net.available && match.available !== false) {
-        chosen = match;
-        break;
-      }
-    }
-    if (!chosen) return json({ok:false,error:"That bundle is no longer available. Refresh and choose another."},409);
+    
+const products = await supplierFetch("plans", env);
+
+if (!Array.isArray(products)) {
+  throw new Error("Unexpected plans response from ResellerXpress.");
+}
+
+const chosen = products.find(
+  plan => Number(plan.id) === productId && plan.available !== false
+);
+
+if (!chosen) {
+  return json({
+    ok: false,
+    error: "That bundle is unavailable. Please select another bundle."
+  }, 400);
+}
+
     const amountGhs = Number((Number(chosen.price) + markup(env)).toFixed(2));
     if (!Number.isFinite(amountGhs) || amountGhs <= 0) return json({ok:false,error:"Invalid bundle price."},502);
 
