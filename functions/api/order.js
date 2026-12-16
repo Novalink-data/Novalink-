@@ -19,15 +19,17 @@ export async function onRequestPost({ request, env }) {
     if (!/^[A-Za-z0-9._:-]{8,100}$/.test(payRef)) return json({ok:false,error:"Invalid payment reference."},400);
 
     // Fetch current product data server-side. Never trust a browser-supplied price.
-    const products = await supplierFetch("products.php", env);
-    let chosen = null;
-    for (const net of (products.networks || [])) {
-      const match = (net.bundles || []).find(b => Number(b.product_id) === productId);
-      if (match && net.available && match.available !== false) {
-        chosen = { ...match, network: net.code };
-        break;
-      }
-    }
+    
+const products = await supplierFetch("plans", env);
+
+if (!Array.isArray(products)) {
+  throw new Error("Unexpected plans response from ResellerXpress.");
+}
+
+const chosen = products.find(
+  plan => Number(plan.id) === productId && plan.available !== false
+);
+
     if (!chosen) return json({ok:false,error:"That bundle is no longer available. Refresh the page and choose another."},409);
 
     const expectedGhs = Number((Number(chosen.price) + markup(env)).toFixed(2));
